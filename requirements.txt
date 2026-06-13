@@ -1,0 +1,5 @@
+streamlit
+snowflake-snowpark-python
+pypdf2
+python-docx
+openpyxl

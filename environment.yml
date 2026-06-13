@@ -1,0 +1,13 @@
+name: impactiq
+channels:
+  - snowflake
+  - conda-forge
+dependencies:
+  - python=3.11
+  - streamlit
+  - snowflake-snowpark-python
+  - openpyxl
+  - pip
+  - pip:
+      - pypdf2
+      - python-docx
